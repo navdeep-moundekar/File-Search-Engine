@@ -1,0 +1,1 @@
+Java programming uses classes, objects and interfaces. Java supports multithreading through thread pools and ExecutorService. Java collections include HashMap and PriorityQueue.

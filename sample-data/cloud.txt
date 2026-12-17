@@ -1,0 +1,1 @@
+AWS cloud computing provides EC2 virtual servers, S3 storage and IAM security. Cloud applications use networking, monitoring and deployment automation.

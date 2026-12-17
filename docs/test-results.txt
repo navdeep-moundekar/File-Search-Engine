@@ -1,0 +1,23 @@
+Build successful: dist/file-search-engine.jar
+PASS search before indexing rejected
+PASS recursive index, skips and malformed UTF-8
+PASS case-insensitive search and TF ranking
+PASS AND query
+PASS OR query
+PASS unknown term AND
+PASS unknown term OR
+PASS empty query
+PASS unicode search
+PASS top-K heap
+PASS duplicate query words ignored
+PASS prefix trie
+PASS missing prefix
+PASS tie broken by path
+PASS one vs four threads same ranking
+PASS 50 concurrent searches
+PASS refresh removes stale terms
+PASS invalid directory preserves prior index
+PASS empty directory
+PASS 3000-file synthetic index
+Synthetic run: 3,000 files, 3,004 terms, 12,030 postings, 113 ms, 4 workers
+ALL TESTS PASSED: 20

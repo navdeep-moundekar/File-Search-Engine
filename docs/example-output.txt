@@ -1,0 +1,29 @@
+
++==========================================================+
+|                    FILE SEARCH ENGINE                    |
+|          JAVA / DSA / CONCURRENT LOCAL INDEXING           |
++==========================================================+
+
+ [INDEX REPORT]
+ ------------------------------------------------------------
+ Folder            <project>/sample-data
+ Indexed files     7
+ Skipped files     0
+ Read/walk errors  0
+ Unique terms      100
+ Posting entries   130
+ Worker threads    4
+ Elapsed           37 ms
+
+ [SEARCH RESULTS] java multithreading | ANY | 4 shown | 12.495 ms
+------------------------------------------------------------
+  1. 5.066     engineering/java.txt
+     Matched 2/2 distinct query terms
+  2. 4.470     engineering/concurrency.md
+     Matched 2/2 distinct query terms
+  3. 2.489     engineering/Example.java
+     Matched 1/2 distinct query terms
+  4. 1.470     notes.csv
+     Matched 1/2 distinct query terms
+------------------------------------------------------------
+ Scores are relevance weights, not percentages.

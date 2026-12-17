@@ -1,0 +1,1 @@
+Machine learning uses data, algorithms and model evaluation. Python supports machine learning. Search engines use ranking algorithms and information retrieval.
